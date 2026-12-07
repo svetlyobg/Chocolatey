@@ -169,7 +169,7 @@ namespace Chocolatey
             this.btnInstAdbRdrDC.Name = "btnInstAdbRdrDC";
             this.btnInstAdbRdrDC.Size = new System.Drawing.Size(174, 30);
             this.btnInstAdbRdrDC.TabIndex = 7;
-            this.btnInstAdbRdrDC.Text = "Install Adobew Reader DC";
+            this.btnInstAdbRdrDC.Text = "Install Adobe Reader DC";
             this.btnInstAdbRdrDC.UseVisualStyleBackColor = false;
             this.btnInstAdbRdrDC.Click += new System.EventHandler(this.btnInstAdbRdrDC_Click);
             // 

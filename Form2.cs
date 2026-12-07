@@ -100,12 +100,10 @@ namespace Chocolatey
             try
             {
                 Chocolatey.PowerShellCmd.PowerShellCommand("choco install foxitreader -y", ref txtMsg);
-                System.Windows.Forms.Application.Exit();
             }
             catch (Exception ex)
             {
                 txtMsg.Text = ex.ToString();
-                System.Windows.Forms.Application.Exit();
             }
         }
 

@@ -14,15 +14,22 @@ namespace Chocolatey
         {
             txtMsgClear(ref txtMsg);
 
-            lockForm(true);
-            var sb = new StringBuilder();
-            using (RunspaceInvoke invoker = new RunspaceInvoke())
+            Form ownerForm = txtMsg != null ? txtMsg.FindForm() : Form.ActiveForm;
+            lockForm(ownerForm, true);
+            try
             {
-                var someResult = invoker.Invoke(cmd);
-                someResult.ToList().ForEach(c => sb.AppendLine(c.ToString()));
+                var sb = new StringBuilder();
+                using (RunspaceInvoke invoker = new RunspaceInvoke())
+                {
+                    var someResult = invoker.Invoke(cmd);
+                    someResult.ToList().ForEach(c => sb.AppendLine(c.ToString()));
+                }
+                txtMsg.Text = sb.ToString();
             }
-            txtMsg.Text = sb.ToString();
-            lockForm(false);
+            finally
+            {
+                lockForm(ownerForm, false);
+            }
         }
         public static void txtMsgClear(ref TextBox txtMsg)
         {
@@ -31,23 +38,30 @@ namespace Chocolatey
         }
         public static void lockForm(bool lockIt)
         {
-            var f = new Form1();
-            foreach (var c in f.Controls)
+            lockForm(Form.ActiveForm, lockIt);
+        }
+        public static void lockForm(Form form, bool lockIt)
+        {
+            if (form != null)
+            {
+                SetButtonsEnabled(form, !lockIt);
+            }
+            Cursor.Current = lockIt ? Cursors.WaitCursor : Cursors.Default;
+            Application.DoEvents();
+        }
+        private static void SetButtonsEnabled(Control container, bool enabled)
+        {
+            foreach (Control c in container.Controls)
             {
                 if (c is Button)
                 {
-                    ((Button)c).Enabled = lockIt;
+                    c.Enabled = enabled;
+                }
+                else if (c.HasChildren)
+                {
+                    SetButtonsEnabled(c, enabled);
                 }
             }
-            if (lockIt)
-            {
-                Cursor.Current = Cursors.WaitCursor;
-            }
-            else
-            {
-                Cursor.Current = Cursors.Default;
-            }
-            Application.DoEvents();
         }
     }
 }
