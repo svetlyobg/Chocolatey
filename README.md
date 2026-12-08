@@ -82,6 +82,9 @@ Chocolatey/
 ├── Chocolatey.csproj
 ├── Chocolatey.sln
 ├── CLAUDE.md
+├── docs/
+│   ├── screenshot-packages.png
+│   └── screenshot.png
 ├── Form1.cs
 ├── Form1.Designer.cs
 ├── Form1.resx
@@ -185,6 +188,9 @@ Chocolatey/
 ├── Chocolatey.csproj
 ├── Chocolatey.sln
 ├── CLAUDE.md
+├── docs/
+│   ├── screenshot-packages.png
+│   └── screenshot.png
 ├── Form1.cs
 ├── Form1.Designer.cs
 ├── Form1.resx
