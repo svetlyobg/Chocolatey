@@ -10,6 +10,8 @@
 ![Twitter Follow](https://img.shields.io/twitter/follow/svkosev?style=social)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/svetlozar-kosev-m-sc-it-278058144/)
 
+![Chocolatey GUI](docs/screenshot.png)
+
 [Български](#български) · [English](#english)
 
 ---
@@ -43,6 +45,8 @@
   - **PDF четци:** Adobe Reader DC (`adobereader`), Foxit Reader (`foxitreader`).
   - **Microsoft Office и комуникация:** MS Office Deployment Tools (`microsoft-office-deployment`), Office 2013 Pro Plus (`officeproplus2013`), Office 365 Home Premium (`office365homepremium`), Office 2019 Pro Plus (`office2019proplus`), Office 365 Business (`office365business`), Skype (`skype`).
 - Готови за копиране команди за деинсталиране (`choco uninstall SOFTWARE -y` и `choco uninstall SOFTWARE -y --remove-dependencies`).
+
+![Прозорец за инсталиране на пакети](docs/screenshot-packages.png)
 
 ### Изисквания
 
@@ -105,6 +109,10 @@ Chocolatey/
 - **Външни връзки:** бутоните `Browse Online Packages` и `Online Documentation` отварят линковете чрез протокола `microsoft-edge:` (изисква Microsoft Edge).
 - **`List All Packages`:** `choco list all` връща голям брой резултати и може да отнеме значително време.
 
+### Автор
+
+**Svetlozar Kosev** · [LinkedIn](https://www.linkedin.com/in/svetlozar-kosev-m-sc-it-278058144/) · [GitHub](https://github.com/svetlyobg) · [itproblems.work](https://itproblems.work/)
+
 ### Лиценз
 
 Този проект се разпространява под лиценза [MIT](LICENSE).
@@ -140,6 +148,8 @@ A Windows Forms desktop GUI (C# / .NET Framework 4.7.2) for managing the [Chocol
   - **PDF Readers:** Adobe Reader DC (`adobereader`), Foxit Reader (`foxitreader`).
   - **Microsoft Office & Communication:** MS Office Deployment Tools (`microsoft-office-deployment`), Office 2013 Pro Plus (`officeproplus2013`), Office 365 Home Premium (`office365homepremium`), Office 2019 Pro Plus (`office2019proplus`), Office 365 Business (`office365business`), Skype (`skype`).
 - Copyable uninstall reference commands (`choco uninstall SOFTWARE -y` and `choco uninstall SOFTWARE -y --remove-dependencies`).
+
+![Package installer window](docs/screenshot-packages.png)
 
 ### Requirements
 
@@ -201,6 +211,10 @@ Chocolatey/
 - **Synchronous execution:** PowerShell commands run synchronously via `RunspaceInvoke`; form buttons are disabled until the current command completes.
 - **External links:** `Browse Online Packages` and `Online Documentation` open URLs using the `microsoft-edge:` protocol handler (requires Microsoft Edge).
 - **`List All Packages`:** `choco list all` queries the entire remote feed and may take a long time.
+
+### Author
+
+**Svetlozar Kosev** · [LinkedIn](https://www.linkedin.com/in/svetlozar-kosev-m-sc-it-278058144/) · [GitHub](https://github.com/svetlyobg) · [itproblems.work](https://itproblems.work/)
 
 ### License
 
